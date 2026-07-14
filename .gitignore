@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Data files (optional)
+*.csv
